@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uygulamalar.btrehberilab.com.tr/sitemap.xml
