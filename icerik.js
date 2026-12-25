@@ -10,5 +10,9 @@
 // Konu yazarsan listenin üstünde filtre düğmeleri çıkar. Tarih yazarsan en yeni kayıt başa gelir.
 
 window.ICERIK = [
-
+  { ad: '3B anahtarlık yapımı', aciklama: 'İsim, plaka ya da forma seç, yazını yaz, 3B yazıcı dosyasını indir.', adres: 'anahtarlik/', konu: '3B yazıcı' },
+  { ad: '3B damga yapımı', aciklama: 'Yazı, simge, çizim ya da resimden kendi damganı tasarla.', adres: 'damga/', konu: '3B yazıcı' },
+  { ad: '3B kutu yapımı', aciklama: 'Ölçüyü gir, kapağı ve bölmeleri seç. İstersen kutunun şeklini kendin çiz.', adres: 'kutu/', konu: '3B yazıcı' },
+  { ad: '3B model bölme', aciklama: 'Tablaya sığmayan modeli geçmeli parçalara ayır. STL, OBJ ve 3MF açar.', adres: 'model-bolme/', konu: '3B yazıcı' },
+  { ad: 'Nörüyon', aciklama: 'Örgü motifi çizerek örüntü, simetri, kesir ve yüzde çalış. İlkokul ve ortaokul görevleri var.', adres: 'noruyon/', konu: 'Matematik' },
 ];
