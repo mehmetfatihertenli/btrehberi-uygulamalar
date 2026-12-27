@@ -1259,5 +1259,6 @@ const mq=matchMedia('(max-width:820px)'),dock=()=>{if(mq.matches){$('main').afte
 mq.onchange=dock;dock();new ResizeObserver(()=>fit()).observe(cv);
 Promise.all([document.fonts.load('800 40px "Baloo 2"','Ağş'),document.fonts.load('600 40px Caveat','Ağş')]).finally(()=>{icons();start('kalpli')});
 </script>
+<script>(function(){if(location.protocol==='file:')return;var a=(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://btrehberilab.com.tr')+'/api/ziyaret';function s(n){return fetch(a,{method:'POST',credentials:'include'}).then(function(r){return r.json()}).then(function(v){if(v.tekrar)return n?s(n-1):0;if(v.toplam>=0){window.__ziyaret=v;dispatchEvent(new CustomEvent('ziyaret',{detail:v}))}}).catch(function(){})}s(1);if(document.body.dataset.site==='vitrin')setInterval(function(){if(!document.hidden)s(1)},3e5)})()</script>
 </body>
 </html>
