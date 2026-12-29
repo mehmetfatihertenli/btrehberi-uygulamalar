@@ -13,6 +13,14 @@
 
 // Liste yazıldığı sırayla görünür. Yeni uygulamayı en üste yaz.
 window.ICERIK = [
+  { ad: 'MEB-KİT atölyesi', aciklama: 'Setin parçalarını tanı, devreyi ekranda kur, bloklarla programla. Arduino kodunu da indirebilirsin.', adres: 'mebkit/', konu: 'Robotik', resim: 'mebkit/kapak.jpg' },
+  { ad: 'Gökyüzündeki komşularımız', aciklama: 'Güneş’i döndür, Ay’ın evrelerini izle. Güneş, Dünya ve Ay’ı bir arada gör.', adres: 'gokyuzu/', konu: '5. sınıf fen', resim: 'gokyuzu/kapak.jpg' },
+  { ad: 'Kuvveti tanıyalım', aciklama: 'Dinamometreyi çek, kuvveti ölç. Kütleyi, ağırlığı ve sürtünmeyi dene.', adres: 'kuvvet/', konu: '5. sınıf fen', resim: 'kuvvet/kapak.jpg' },
+  { ad: 'Canlıların yapısına yolculuk', aciklama: 'Bitki ve hayvan hücresinin içine bak. İskeleti ve kasları tanı.', adres: 'canlilar/', konu: '5. sınıf fen', resim: 'canlilar/kapak.jpg' },
+  { ad: 'Işığın dünyası', aciklama: 'Ampulü ve cisimleri sürükle, ışığın nereye ulaştığını ve gölgenin nasıl oluştuğunu gör.', adres: 'isik/', konu: '5. sınıf fen', resim: 'isik/kapak.jpg' },
+  { ad: 'Maddenin doğası', aciklama: 'Katı, sıvı ve gazın taneciklerini izle. Isıt, soğut, hâlini değiştir.', adres: 'madde/', konu: '5. sınıf fen', resim: 'madde/kapak.jpg' },
+  { ad: 'Yaşamımızdaki elektrik', aciklama: 'Pili, duyu ve ampulü yerine tak, devreyi kur. Devre şemasını ve sembolleri öğren.', adres: 'elektrik/', konu: '5. sınıf fen', resim: 'elektrik/kapak.jpg' },
+  { ad: 'Sürdürülebilir yaşam ve geri dönüşüm', aciklama: 'Atıkları doğru kutuya at, neyin geri dönüştüğünü öğren.', adres: 'geri-donusum/', konu: '5. sınıf fen', resim: 'geri-donusum/kapak.jpg' },
   { ad: 'Kalem isimliği', aciklama: 'Sınıf listesini yapıştır, her öğrenciye kalemine takacağı renkli bir isimlik çıksın.', adres: 'kalem-isimligi/', konu: '3B yazıcı', resim: 'kalem-isimligi/kapak.jpg' },
   { ad: '3B ısıl şekillendirme', aciklama: 'Düz bastığın ağı ısıtıp kalıpla top, kalp ya da yıldız süse çevir. Kalıbını da hazırlar.', adres: 'isil-sekillendirme/', konu: '3B yazıcı', resim: 'isil-sekillendirme/kapak.jpg' },
   { ad: '3B motif yapımı', aciklama: 'Petek, arabesk ya da Selçuklu motifi seç, adını yaz. Kapı süsü, bardak altlığı ya da kitap ayracı yap.', adres: 'motif/', konu: '3B yazıcı', resim: 'motif/kapak.jpg' },
