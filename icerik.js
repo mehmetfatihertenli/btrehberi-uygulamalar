@@ -13,6 +13,7 @@
 
 // Liste yazıldığı sırayla görünür. Yeni uygulamayı en üste yaz.
 window.ICERIK = [
+  { ad: 'Kâğıt piyano', aciklama: 'Piyano tuşlarını yazdır, telefonun ya da bilgisayarın kamerasıyla kâğıtta çal. Kolaydan zora 17 ders var.', adres: 'https://sinifpanosu.btrehberilab.com.tr/kagit-piyano/', konu: 'Müzik', resim: 'kagit-piyano/kapak.jpg' },
   { ad: '3B kabartma atölyesi', aciklama: 'Resmini, yazını ya da çizimini 3B kabartmaya çevir. Yüksekliğini ayarla, projeni kaydet, 3B yazıcı dosyasını indir.', adres: 'kabartma/', konu: '3B yazıcı', resim: 'kabartma/kapak.jpg' },
   { ad: 'MEB-KİT atölyesi', aciklama: 'Setin parçalarını tanı, devreyi ekranda kur, bloklarla programla. Arduino kodunu da indirebilirsin.', adres: 'mebkit/', konu: 'Robotik', resim: 'mebkit/kapak.jpg' },
   { ad: 'Gökyüzündeki komşularımız', aciklama: 'Güneş’i döndür, Ay’ın evrelerini izle. Güneş, Dünya ve Ay’ı bir arada gör.', adres: 'gokyuzu/', konu: '5. sınıf fen', resim: 'gokyuzu/kapak.jpg' },
